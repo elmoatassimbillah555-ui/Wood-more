@@ -1,0 +1,6 @@
+{
+  "name": "أسطورة واد مرة - الأغواط",
+  "description": "لعبة أكشن وعالم مفتوح خفيفة مستوحاة من واد مرة والأغواط بالجزائر، تدعم الوضع الأفقي على الهاتف مع نظام استدعاءات الأبطال والزعيم عنتر ومتجر متكامل ومساعد صوتي مباشر.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
